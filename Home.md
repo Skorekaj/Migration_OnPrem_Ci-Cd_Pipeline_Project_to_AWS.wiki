@@ -13,8 +13,8 @@ I create a python program that extracts the EC2 information from the file create
 Lastly i create a BASH script that wraps the hole thing into one migration command that kicks of the Terraform scripts, extracts the relevant AWS/EC2 information from the Terraform IaC using the python program and then Migrates the content of the On-prem Docker images to AWS in one automated step.
 
 ### Details:
-Further details and collateral can be found in the code section: https://github.com/Skorekaj/Project-CICD_Jenkins_Sonar_Qube_Docker_NginX
-
+Further details and collateral can be found in the [code section](https://github.com/Skorekaj/Migration_OnPrem_Ci-Cd_Pipeline_Project_to_AWS)
+<br>
 1. Install Terraform on a 3rd party Linux SBC
 2. Configure AWS CLI
 3. Create a directory for the Terraform configuration files main.tf, etc. [Files](https://github.com/Skorekaj/Migration_OnPrem_Ci-Cd_Pipeline_Project_to_AWS)
